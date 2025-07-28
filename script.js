@@ -9,7 +9,7 @@ const ques=document.querySelector("#ques");
 const questions=[
     {
         question: "Are You an Introvert or an Extrovert? ",
-        option1: "Jus a Introvert.",
+        option1: "Jus an Introvert.",
         option2: "Im an Extrovert!!"
     },
     {
