@@ -56,6 +56,8 @@ function nextslide(){
     }
 }
 
+//ignore this
+
 //give console logs everytime a button is clicked
 bone.addEventListener('click',()=>{                      //(onclick can aslo be used instead)
     console.log("clicked option1.")
