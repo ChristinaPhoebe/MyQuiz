@@ -2,6 +2,7 @@ html, body{
     height: 100%;
     margin: 0;
     padding: 0;
+    overflow: hidden;
 }
 body{
     background: linear-gradient(to bottom, #ffe0f0, #d5c7f7)
@@ -15,36 +16,79 @@ h2{
     margin-top: 5px;
 }
 
-#box{
+#box, #result-box{
     background-color: black;
     color: white;
     border-style: double;
     border-color: black;
-    border-radius: 5px;
+    border-radius: 6px;
     width: max-content;
-    padding-right: 20px;
-    padding-left: 20px;
+    padding: 5px 20px;
     margin-top: 50px;
     margin-bottom: 50px;
     box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#result-box {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(37, 37, 37);
 }
 
 #bone:hover{
     background-color: palevioletred;
     color: white;
 }
+
 #btwo:hover{
     background-color: peru;
     color: white;
 }
-#bone, #btwo{
+#bone, #btwo {
     border-radius: 2px;
+    border: none;
+    width: 250px;
+    height: 50px;
+    display: none;
+}
+
+#ques{
+    padding: 15px;
+    display: none;
+}
+
+button {
+    display: block;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+#start, #reset {
+    border-radius: 4px;
     border: none;
     width: 250px;
     height: 50px;
 }
 
-#ques{
-    padding-top: 15px;
+#reset {
+    border: 2px solid black;
+    background: #FF7A8A;
+    color: white;
+    font-weight: bold;
 }
 
+#start:hover {background-color: rgb(233, 220, 84);}
+#reset:hover {background: #E96373;}
+
+#desc {
+    font-family: Arial, Helvetica, sans-serif;
+    color:black;
+    padding: 0 8px;
+}
+
+#title {
+    margin-top: 4px;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
