@@ -40,7 +40,7 @@ const questions=[
 
 const result = [
   {
-    id: "quiet_observer",
+    id: "quiet_observer.png",
     title: "The Quiet Observer",
     description: [
       "You prefer observing before acting.",
@@ -49,7 +49,7 @@ const result = [
     ]
   },
   {
-    id: "social_explorer",
+    id: "social_explorer.png",
     title: "The Social Explorer",
     description: [
       "You’re driven by experiences and connection.",
@@ -58,7 +58,7 @@ const result = [
     ]
   },
   {
-    id: "balanced_wanderer",
+    id: "balanced_wanderer.png",
     title: "The Balanced Wanderer",
     description: [
       "You move easily between calm and chaos.",
@@ -67,7 +67,7 @@ const result = [
     ]
   },
   {
-    id: "curious_thinker",
+    id: "curious_thinker.png",
     title: "The Curious Thinker",
     description: [
       "You’re guided by curiosity more than impulse.",
@@ -76,7 +76,7 @@ const result = [
     ]
   },
   {
-    id: "midnight_strategist",
+    id: "midnight_strategist.png",
     title: "The Midnight Strategist",
     description: [
         "You think best when things are quiet.",
@@ -104,20 +104,21 @@ function nextslide(){
         loadQuestions(currentIndex);
     } else {
         switch (points) {
-            case 0: results(0, '#8B7CF6'); break;
-            case 1: results(1, "#6FA8DC"); break;
-            case 2: results(2, '#7FB3A2'); break;
-            case 3: results(3, '#C38EB4'); break;
-            default: results(4, '#B9A37E'); break;
+            case 0: results(0, '#6F6AE1'); break;
+            case 1: results(1, "#4F86C6"); break;
+            case 2: results(2, '#4E9F8C'); break;
+            case 3: results(3, '#B36A8D'); break;
+            default: results(4, '#A68F5C'); break;
         }
     }
 }
 
 function results(index, color) {
-    console.log(result[index].id);
+    let img = result[index].id;
     let desc = result[index].description[Math.floor(Math.random() * 3)];
     let title = result[index].title;
 
+    document.querySelector('#res-img').src = `img/${img}`;
     document.querySelector('#title').style.color = color;
     document.querySelector('#title').textContent = title;
     document.querySelector('#desc').textContent = desc;
