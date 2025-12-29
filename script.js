@@ -1,9 +1,10 @@
- //adding hint of questions and answers to keep track of buttons clicked
- console.log("intro extro, dogs cats, Mrng Night, Chaos Peace, Invi TT.")                             
+//adding hint of questions and answers to keep track of buttons clicked
+console.log("intro extro, dogs cats, Mrng Night, Chaos Peace, Invi TT.")                             
 
-const bone= document.getElementById('bone');
-const btwo=document.getElementById('btwo');
-const ques=document.querySelector("#ques");
+const bone = document.getElementById('bone');
+const btwo = document.getElementById('btwo');
+const ques = document.querySelector("#ques");
+const start = document.querySelector('#start');
 
 //set of 5questions
 const questions=[
@@ -35,13 +36,13 @@ const questions=[
 ]
 
 //To begin with question1
-let currentIndex=0;
+let currentIndex = 0;
 
 //loads each question set according to the index
 function loadQuestions(index){
-    ques.textContent= questions[index].question;
-    bone.textContent=questions[index].option1;
-    btwo.textContent=questions[index].option2;
+    ques.textContent = questions[index].question;
+    bone.textContent = questions[index].option1;
+    btwo.textContent = questions[index].option2;
 }
 
 //moving to next question after each answer is clicked by increaing index value
@@ -50,9 +51,9 @@ function nextslide(){
     if(currentIndex < questions.length){
         loadQuestions(currentIndex);
     } else{
-        ques.textContent="Yayy!! you've made it to the End!!"
-        bone.style.display="none";
-        btwo.style.display="none";
+        ques.textContent = "Yayy!! you've made it to the End!!"
+        bone.style.display = "none";
+        btwo.style.display = "none";
     }
 }
 
@@ -60,12 +61,22 @@ function nextslide(){
 
 //give console logs everytime a button is clicked
 bone.addEventListener('click',()=>{                      //(onclick can aslo be used instead)
-    console.log("clicked option1.")
-    nextslide();
-});
-btwo.addEventListener('click',()=>{
-    console.log("clicked option2.")
+    console.log("clicked option1.");
     nextslide();
 });
 
-loadQuestions(currentIndex);
+btwo.addEventListener('click',()=>{
+    console.log("clicked option2.");
+    nextslide();
+});
+
+//dum solution for your dum problem
+start.addEventListener('click', function() {
+    console.log("start quiz");
+    start.style.display = 'none';
+    bone.style.display = 'block';
+    btwo.style.display = 'block';
+    ques.style.display = 'block';
+
+    loadQuestions(currentIndex);
+})
