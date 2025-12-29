@@ -16,7 +16,7 @@ h2{
     margin-top: 5px;
 }
 
-#box{
+#box, #result-box{
     background-color: black;
     color: white;
     border-style: double;
@@ -39,7 +39,7 @@ h2{
     background-color: peru;
     color: white;
 }
-#bone, #btwo{
+#bone, #btwo {
     border-radius: 2px;
     border: none;
     width: 250px;
@@ -58,7 +58,7 @@ button {
     cursor: pointer;
 }
 
-#start {
+#start, #reset {
     border-radius: 2px;
     border: none;
     width: 250px;
@@ -66,3 +66,16 @@ button {
 }
 
 #start:hover {background-color: rgb(233, 220, 84);}
+#reset:hover {background-color: rgb(84, 233, 116);}
+
+#desc {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0 8px;
+}
+
+#title {
+    margin-top: 4px;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
